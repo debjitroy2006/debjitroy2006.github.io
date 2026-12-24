@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Design and optical layout of a custom two-color, four-channel time-resolved confocal microscope developed by Debjit Roy, Ph.D.">
+  <meta name="theme-color" content="#101923">
+  <title>Four-channel Confocal Microscope | Debjit Roy, Ph.D.</title>
+  <style>
+    :root{--bg:#101923;--panel:#172431;--ink:#edf3f6;--muted:#a8b8c4;--line:#304352;--accent:#63d6c4;--accent2:#83aef5;--max:1000px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(16,25,35,.92);backdrop-filter:blur(14px);border-bottom:1px solid rgba(168,184,196,.15)}
+    nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:750;letter-spacing:.02em;color:var(--ink)}.brand span{color:var(--accent)}.navlinks{display:flex;gap:20px;flex-wrap:wrap;font-size:.9rem}.navlinks a{color:var(--muted)}
+    main{padding:64px 0 86px}.eyebrow,.kicker{color:var(--accent);font-size:.76rem;font-weight:750;letter-spacing:.16em;text-transform:uppercase}
+    h1{font-size:clamp(2.2rem,5vw,4rem);line-height:1.1;letter-spacing:-.045em;margin:12px 0 18px;max-width:850px}
+    .intro{font-size:1.12rem;color:var(--muted);max-width:850px;margin:0 0 42px}
+    section{margin-top:42px}.section-head{margin-bottom:18px}h2{font-size:clamp(1.55rem,3vw,2.1rem);line-height:1.2;letter-spacing:-.025em;margin:8px 0 12px}
+    p{color:var(--muted);margin:0 0 16px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:clamp(20px,3vw,30px)}
+    .layout-figure{margin:26px 0 0}.layout-figure a{display:block}.layout-figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:9px;background:#0b1118}.layout-figure figcaption{margin-top:12px;color:var(--muted);font-size:.88rem}
+    .architecture{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:20px}.architecture article{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:20px}.architecture h3{font-size:1.02rem;margin:0 0 8px}.architecture p{font-size:.93rem;margin:0}
+    .specs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}.spec{border:1px solid var(--line);border-radius:9px;padding:16px;background:rgba(255,255,255,.02)}.spec strong{display:block;font-size:1.1rem;color:var(--ink)}.spec span{font-size:.84rem;color:var(--muted)}
+    .note{border-left:3px solid var(--accent);padding:4px 0 4px 18px;margin-top:24px}.note p{margin:0}
+    .back{display:inline-block;margin-top:38px;font-weight:650}
+    footer{border-top:1px solid rgba(168,184,196,.13);padding:24px 0;color:var(--muted);font-size:.84rem}
+    @media(max-width:680px){nav{align-items:flex-start;padding:15px 0;flex-direction:column}.navlinks{gap:14px}main{padding:44px 0 64px}.architecture,.specs{grid-template-columns:1fr}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav aria-label="Main navigation">
+  <a class="brand" href="index.html">DEBJIT ROY<span>.</span></a>
+  <div class="navlinks"><a href="index.html#about">About</a><a href="index.html#projects">Projects</a><a href="index.html#experience">Experience</a><a href="resume.html">Resume</a><a href="index.html#contact">Contact</a></div>
+</nav></div></header>
+<main class="wrap">
+  <div class="eyebrow">Project 01 · Optical instrumentation</div>
+  <h1>Two-color, four-channel time-resolved confocal microscope</h1>
+  <p class="intro">I independently developed and integrated a custom confocal microscope for quantitative fluorescence measurements, including single-molecule fluorescence experiments. The system brought together two-color laser excitation, polarization control, confocal spatial filtering, and four-channel single-photon detection in a compact, modular optical layout.</p>
+
+  <section aria-labelledby="overview">
+    <div class="section-head"><div class="kicker">01 / System overview</div><h2 id="overview">From excitation delivery to multi-channel photon detection</h2></div>
+    <div class="panel">
+      <p>The microscope was designed around the requirements of the experiments, available optical-table space, and project budget. I selected and integrated the optical components, established the excitation and collection paths, aligned the system, optimized its performance, and supported its use by other researchers. Its overall measurement capability is comparable in purpose to a commercial time-resolved confocal platform such as the PicoQuant MicroTime 200, while using a custom optical configuration.</p>
+      <p>Two excitation wavelengths—485 nm and 589 nm—were delivered to the microscope through a polarization-maintaining single-mode fiber. Fluorescence returning through the objective was separated from excitation light and directed through confocal and spectral/polarization selection optics to single-photon avalanche diode (SPAD) detectors.</p>
+      <div class="specs">
+        <div class="spec"><strong>485 nm + 589 nm</strong><span>Two excitation wavelengths</span></div>
+        <div class="spec"><strong>4 channels</strong><span>Single-photon fluorescence detection</span></div>
+        <div class="spec"><strong>SPAD</strong><span>Single-photon counting detectors</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="architecture">
+    <div class="section-head"><div class="kicker">02 / Optical architecture</div><h2 id="architecture">How the confocal unit is organized</h2></div>
+    <div class="architecture">
+      <article><h3>Excitation input and beam steering</h3><p>The excitation beam arrives from the laser-coupling unit and enters the confocal unit through a set of steering mirrors. The upstream coupling unit combines the free-space laser beams and couples them into a polarization-maintaining single-mode fiber. Waveplates provide independent adjustment of the excitation polarization.</p></article>
+      <article><h3>Main dichroic and microscope interface</h3><p>The collimated beam emerging from the fiber is directed into the microscope through the main dichroic. The dichroic reflects excitation light toward the objective while allowing returning fluorescence to pass into the detection path.</p></article>
+      <article><h3>Confocal filtering and channel separation</h3><p>Collected fluorescence is spatially filtered by the confocal pinhole to reject out-of-focus light. Downstream dichroic and polarization optics—including the polarization beam splitter shown in the layout—route the signal into the configured detection channels.</p></article>
+      <article><h3>Photon detection and alignment diagnostics</h3><p>Four SPAD single-photon counting detectors provide the fluorescence detection channels. The layout also includes a CCD camera and a photodiode in the optical arrangement for beam inspection and signal/alignment diagnostics.</p></article>
+    </div>
+  </section>
+
+  <section aria-labelledby="layout">
+    <div class="section-head"><div class="kicker">03 / Optical design layout</div><h2 id="layout">Main confocal microscope unit</h2></div>
+    <p>The layout below shows the component arrangement on the optical breadboard, including the main dichroic, polarization beam splitter (PBS), confocal pinhole, CCD camera, photodiode, steering mirrors, excitation input from the laser-coupling unit, and SPAD detector modules.</p>
+    <figure class="layout-figure">
+      <a href="Confocal%20Box%20layout.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open the full-size optical design layout">
+        <img src="Confocal%20Box%20layout.jpg" alt="Annotated optical design layout of the main confocal microscope unit showing the PBS, main dichroic, confocal pinhole, CCD camera, photodiode, steering mirrors, excitation laser input, and four SPAD detector modules" loading="lazy">
+      </a>
+      <figcaption>Optical design layout of the custom confocal microscope unit. Select the image to open the full-size version.</figcaption>
+    </figure>
+  </section>
+
+  <section aria-labelledby="integration">
+    <div class="section-head"><div class="kicker">04 / Integration and commissioning</div><h2 id="integration">Alignment, validation, and troubleshooting</h2></div>
+    <div class="panel">
+      <p>A key integration challenge was achieving stable coupling into the single-mode fiber and maintaining precise alignment through the downstream microscope and detection optics. I checked beam profiles, optimized fiber coupling and polarization, aligned the collimated output through the microscope dichroic, and iteratively optimized the confocal pinhole and detector alignment. I also addressed stray excitation light and background signals; shielding around the main confocal unit, sample stage, and optical path helped bring ambient-light background close to the detector dark-count level.</p>
+      <p>During initial commissioning, the time-averaged detector signal was within the expected range, but the fluorescence traces did not show the characteristic intensity bursts expected from single molecules. This indicated a subtle excitation-beam alignment issue: light was passing through the objective, but the beam was not optimally centered. The back-scattered image appeared symmetric and did not make the misalignment obvious. I walked the beam to improve centering through the objective and adjusted the collection-path alignment over several iterations until the expected single-molecule fluorescence bursts were recovered.</p>
+      <p>These tests connected optical alignment to actual measurement performance rather than relying on visual inspection alone. I used blank samples and known reference fluorophores to check background, signal quality, and system response.</p>
+    </div>
+  </section>
+
+  <a class="back" href="index.html#projects">← Back to selected technical projects</a>
+</main>
+<footer><div class="wrap">© 2026 Debjit Roy, Ph.D. · Optical Engineering · Microscopy</div></footer>
+</body>
+</html>
