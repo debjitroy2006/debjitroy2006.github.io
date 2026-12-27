@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Design, construction, and calibration of a Peltier-based microscope temperature controller by Debjit Roy, Ph.D.">
+  <meta name="theme-color" content="#101923">
+  <title>Peltier-based Microscope Temperature Controller | Debjit Roy, Ph.D.</title>
+  <style>
+    :root{--bg:#101923;--panel:#172431;--ink:#edf3f6;--muted:#a8b8c4;--line:#304352;--accent:#63d6c4;--accent2:#83aef5;--max:1000px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(16,25,35,.92);backdrop-filter:blur(14px);border-bottom:1px solid rgba(168,184,196,.15)}
+    nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:750;letter-spacing:.02em;color:var(--ink)}.brand span{color:var(--accent)}.navlinks{display:flex;gap:20px;flex-wrap:wrap;font-size:.9rem}.navlinks a{color:var(--muted)}
+    main{padding:64px 0 86px}.eyebrow,.kicker{color:var(--accent);font-size:.76rem;font-weight:750;letter-spacing:.16em;text-transform:uppercase}
+    h1{font-size:clamp(2.2rem,5vw,4rem);line-height:1.1;letter-spacing:-.045em;margin:12px 0 18px;max-width:850px}
+    .intro{font-size:1.12rem;color:var(--muted);max-width:850px;margin:0 0 42px}
+    section{margin-top:42px}.section-head{margin-bottom:18px}h2{font-size:clamp(1.55rem,3vw,2.1rem);line-height:1.2;letter-spacing:-.025em;margin:8px 0 12px}
+    h3{font-size:1.18rem;line-height:1.3;margin:30px 0 8px}p{color:var(--muted);margin:0 0 16px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:clamp(20px,3vw,30px)}
+    .specs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:20px}.spec{border:1px solid var(--line);border-radius:9px;padding:16px;background:rgba(255,255,255,.02)}.spec strong{display:block;font-size:1.08rem;color:var(--ink)}.spec span{font-size:.84rem;color:var(--muted)}
+    .design-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:20px}.design-gallery figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px;min-width:0}.design-gallery img{display:block;width:100%;height:auto;max-height:620px;object-fit:contain;border-radius:7px;background:#0b1118}.design-gallery figcaption{font-size:.9rem;color:var(--muted);margin-top:11px}.design-gallery .wide{grid-column:1/-1}.design-gallery a{display:block}.design-gallery a:hover{opacity:.92}.subcopy{max-width:850px}
+    .note{border-left:3px solid var(--accent);padding:4px 0 4px 18px;margin-top:22px}.note p{margin:0}
+    .back{display:inline-block;margin-top:38px;font-weight:650}footer{border-top:1px solid rgba(168,184,196,.13);padding:24px 0;color:var(--muted);font-size:.84rem}
+    @media(max-width:720px){nav{align-items:flex-start;padding:15px 0;flex-direction:column}.navlinks{gap:14px}main{padding:44px 0 64px}.specs{grid-template-columns:repeat(2,minmax(0,1fr))}.design-gallery{grid-template-columns:1fr}.design-gallery .wide{grid-column:auto}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav aria-label="Main navigation">
+  <a class="brand" href="index.html">DEBJIT ROY<span>.</span></a>
+  <div class="navlinks"><a href="index.html#about">About</a><a href="index.html#projects">Projects</a><a href="index.html#experience">Experience</a><a href="resume.html">Resume</a><a href="index.html#contact">Contact</a></div>
+</nav></div></header>
+<main class="wrap">
+  <div class="eyebrow">Project 02 · Microscope instrumentation</div>
+  <h1>Peltier-based microscope temperature controller</h1>
+  <p class="intro">I designed and integrated a Peltier-based temperature-control assembly for microscopy experiments requiring controlled sample temperature. The system was developed in Autodesk Fusion 360 and consists of two mechanical/thermal assemblies: a Sample Holder Unit and an Objective Coupler Unit. The complete controller operates over a 10–68 °C range and was characterized using the temperature-dependent fluorescence lifetime of Rhodamine B (RhB) as a sample-plane temperature probe.</p>
+
+  <section aria-labelledby="overview">
+    <div class="section-head"><div class="kicker">01 / System overview</div><h2 id="overview">Two integrated units for temperature-controlled microscopy</h2></div>
+    <div class="panel">
+      <p>The temperature controller consists of two principal parts: (1) the Sample Holder Unit, which provides the temperature-controlled interface for the sample, and (2) the Objective Coupler Unit, which couples the temperature-control assembly to the microscope objective region. The overall arrangement was designed to provide thermal control at the sample while retaining compatibility with the microscope configuration.</p>
+      <p>The controller uses a PT100 temperature sensor and PID feedback control. The mechanical components were designed in Autodesk Fusion 360, fabricated externally, and then assembled, integrated, and tested. The operating range is 10–68 °C, with stable temperature regulation over multi-hour measurements.</p>
+      <div class="specs">
+        <div class="spec"><strong>10–68 °C</strong><span>Operating temperature range</span></div>
+        <div class="spec"><strong>PT100</strong><span>Temperature sensor</span></div>
+        <div class="spec"><strong>PID</strong><span>Feedback temperature control</span></div>
+        <div class="spec"><strong>2 assemblies</strong><span>Sample holder + objective coupler</span></div>
+      </div>
+      <div class="note"><p>For sample-plane calibration, the fluorescence lifetime of Rhodamine B (RhB) was used as a temperature probe, following the lifetime-based thermometry approach described in <em>Photochemical &amp; Photobiological Sciences</em>, 16, 1727 (2017).</p></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="build">
+    <div class="section-head"><div class="kicker">02 / Schematic and mechanical build</div><h2 id="build">System layout and the two component assemblies</h2></div>
+    <p class="subcopy">The overall schematic introduces the arrangement of the temperature controller on the microscope. The following photographs and CAD-derived views show the assembled instrument and the construction of each of its two units.</p>
+    <div class="design-gallery">
+      <figure class="wide">
+        <a href="TempController%20Schematic.jpg" target="_blank" rel="noopener noreferrer"><img src="TempController%20Schematic.jpg" alt="Overall schematic of the Peltier-based microscope temperature controller" loading="lazy"></a>
+        <figcaption>Overall temperature-controller schematic, showing the system arrangement and its relationship to the microscope.</figcaption>
+      </figure>
+      <figure class="wide">
+        <a href="TempController.jpg" target="_blank" rel="noopener noreferrer"><img src="TempController.jpg" alt="Peltier temperature controller mounted on the microscope" loading="lazy"></a>
+        <figcaption>Temperature controller mounted on the microscope — the integrated, in-place instrument assembly.</figcaption>
+      </figure>
+    </div>
+
+    <h3>1. Sample Holder Unit</h3>
+    <p class="subcopy">The Sample Holder Unit forms the temperature-controlled sample interface. The assembled view shows the unit as integrated, while the partwise view presents its individual mechanical components.</p>
+    <div class="design-gallery">
+      <figure><a href="TempControllerUnit_SampleHolder.tif" target="_blank" rel="noopener noreferrer"><img src="TempControllerUnit_SampleHolder.tif" alt="Assembled Sample Holder Unit" loading="lazy"></a><figcaption>Sample Holder Unit — assembled view.</figcaption></figure>
+      <figure><a href="TempControllerUnit_Sample%20Holder_Partwise.tif" target="_blank" rel="noopener noreferrer"><img src="TempControllerUnit_Sample%20Holder_Partwise.tif" alt="Disassembled, partwise view of the Sample Holder Unit" loading="lazy"></a><figcaption>Sample Holder Unit — disassembled, partwise view of the component construction.</figcaption></figure>
+    </div>
+
+    <h3>2. Objective Coupler Unit</h3>
+    <p class="subcopy">The Objective Coupler Unit provides the mechanical interface at the microscope objective. The assembled and partwise views document the complete unit and its individual components.</p>
+    <div class="design-gallery">
+      <figure><a href="TempControllerUnit_ObjectiveClamp.png" target="_blank" rel="noopener noreferrer"><img src="TempControllerUnit_ObjectiveClamp.png" alt="Assembled Objective Coupler Unit" loading="lazy"></a><figcaption>Objective Coupler Unit — assembled view.</figcaption></figure>
+      <figure><a href="TempControllerUnit_ObjectiveClamp_Partwise.tif" target="_blank" rel="noopener noreferrer"><img src="TempControllerUnit_ObjectiveClamp_Partwise.tif" alt="Disassembled, partwise view of the Objective Coupler Unit" loading="lazy"></a><figcaption>Objective Coupler Unit — disassembled, partwise view of the component construction.</figcaption></figure>
+    </div>
+  </section>
+
+  <section aria-labelledby="calibration">
+    <div class="section-head"><div class="kicker">03 / Thermal simulation and calibration</div><h2 id="calibration">Evaluating temperature distribution and calibrating the sample plane</h2></div>
+    <p class="subcopy">Thermal simulation was used to examine the temperature distribution across the controller assembly. The sample holder was then calibrated experimentally using the temperature dependence of RhB fluorescence lifetime. The lifetime decreases as the sample-holder block temperature increases, providing a fluorescence-based readout for sample-plane temperature.</p>
+    <div class="design-gallery">
+      <figure><a href="Peltier%20Simulation%20Temp_1.tif" target="_blank" rel="noopener noreferrer"><img src="Peltier%20Simulation%20Temp_1.tif" alt="First simulated temperature distribution of the Peltier temperature controller" loading="lazy"></a><figcaption>Thermal simulation — temperature distribution, view 1.</figcaption></figure>
+      <figure><a href="Peltier%20Simulation%20Temp_2.jpg" target="_blank" rel="noopener noreferrer"><img src="Peltier%20Simulation%20Temp_2.jpg" alt="Second simulated temperature distribution of the Peltier temperature controller" loading="lazy"></a><figcaption>Thermal simulation — temperature distribution, view 2.</figcaption></figure>
+      <figure class="wide"><a href="Lifetime%20vs%20Temp.jpg" target="_blank" rel="noopener noreferrer"><img src="Lifetime%20vs%20Temp.jpg" alt="Measured Rhodamine B fluorescence lifetime versus sample-holder block temperature" loading="lazy"></a><figcaption>RhB lifetime versus temperature — measured fluorescence lifetime decreases with increasing temperature of the sample-holder block. RhB lifetime was used as the temperature probe for sample-plane calibration.</figcaption></figure>
+      <figure class="wide"><a href="Temperature%20Controller%20Calibration%20Plot.png" target="_blank" rel="noopener noreferrer"><img src="Temperature%20Controller%20Calibration%20Plot.png" alt="Final calibration plot for the complete microscope temperature controller" loading="lazy"></a><figcaption>Temperature-controller calibration — final calibration plot for the complete system, relating the controller readout to the sample-plane temperature determined using RhB fluorescence lifetime.</figcaption></figure>
+    </div>
+    <div class="panel" style="margin-top:22px">
+      <p>The controller maintained the temperature at the control block to within approximately ±0.1 °C. At the sample plane, the calibration accuracy was approximately ±1 °C, limited by the uncertainty of the RhB fluorescence-lifetime temperature probe. The system reached its target temperature with an approximately 20-second settling time and supported controlled heating or cooling ramps of up to about 1.5 °C/min for quasi-steady-state measurements.</p>
+    </div>
+  </section>
+
+  <a class="back" href="index.html#projects">← Back to selected technical projects</a>
+</main>
+<footer><div class="wrap">© 2026 Debjit Roy, Ph.D. · Optical Engineering · Microscopy</div></footer>
+</body>
+</html>
