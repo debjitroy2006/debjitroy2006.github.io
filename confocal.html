@@ -17,13 +17,13 @@
     .intro{font-size:1.12rem;color:var(--muted);max-width:850px;margin:0 0 42px}
     section{margin-top:42px}.section-head{margin-bottom:18px}h2{font-size:clamp(1.55rem,3vw,2.1rem);line-height:1.2;letter-spacing:-.025em;margin:8px 0 12px}
     p{color:var(--muted);margin:0 0 16px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:clamp(20px,3vw,30px)}
-    .layout-figure{margin:26px 0 0}.layout-figure a{display:block}.layout-figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:9px;background:#0b1118}.layout-figure figcaption{margin-top:12px;color:var(--muted);font-size:.88rem}
+    .layout-figure{margin:26px 0 0}.layout-figure a{display:block}.layout-figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:9px;background:#0b1118}.layout-figure figcaption{margin-top:12px;color:var(--muted);font-size:.88rem}.design-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:22px}.design-gallery figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px}.design-gallery figure img{display:block;width:100%;height:auto;border-radius:7px;background:#0b1118}.design-gallery figcaption{font-size:.9rem;color:var(--muted);margin-top:11px}.design-gallery .wide{grid-column:1/-1}.design-gallery .wide img{max-height:620px;object-fit:contain}.design-subhead{margin:30px 0 8px;font-size:1.18rem}.design-intro{max-width:850px}.design-gallery a{display:block}.design-gallery a:hover{opacity:.92}
     .architecture{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:20px}.architecture article{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:20px}.architecture h3{font-size:1.02rem;margin:0 0 8px}.architecture p{font-size:.93rem;margin:0}
     .specs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}.spec{border:1px solid var(--line);border-radius:9px;padding:16px;background:rgba(255,255,255,.02)}.spec strong{display:block;font-size:1.1rem;color:var(--ink)}.spec span{font-size:.84rem;color:var(--muted)}
     .note{border-left:3px solid var(--accent);padding:4px 0 4px 18px;margin-top:24px}.note p{margin:0}
     .back{display:inline-block;margin-top:38px;font-weight:650}
     footer{border-top:1px solid rgba(168,184,196,.13);padding:24px 0;color:var(--muted);font-size:.84rem}
-    @media(max-width:680px){nav{align-items:flex-start;padding:15px 0;flex-direction:column}.navlinks{gap:14px}main{padding:44px 0 64px}.architecture,.specs{grid-template-columns:1fr}}
+    @media(max-width:680px){nav{align-items:flex-start;padding:15px 0;flex-direction:column}.navlinks{gap:14px}main{padding:44px 0 64px}.architecture,.specs,.design-gallery{grid-template-columns:1fr}.design-gallery .wide{grid-column:auto}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
   </style>
 </head>
@@ -61,14 +61,65 @@
   </section>
 
   <section aria-labelledby="layout">
-    <div class="section-head"><div class="kicker">03 / Optical design layout</div><h2 id="layout">Main confocal microscope unit</h2></div>
-    <p>The layout below shows the component arrangement on the optical breadboard, including the main dichroic, polarization beam splitter (PBS), confocal pinhole, CCD camera, photodiode, steering mirrors, excitation input from the laser-coupling unit, and SPAD detector modules.</p>
-    <figure class="layout-figure">
-      <a href="Confocal%20Box%20layout.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open the full-size optical design layout">
-        <img src="Confocal%20Box%20layout.jpg" alt="Annotated optical design layout of the main confocal microscope unit showing the PBS, main dichroic, confocal pinhole, CCD camera, photodiode, steering mirrors, excitation laser input, and four SPAD detector modules" loading="lazy">
-      </a>
-      <figcaption>Optical design layout of the custom confocal microscope unit. Select the image to open the full-size version.</figcaption>
-    </figure>
+    <div class="section-head"><div class="kicker">03 / Optical design and 3D CAD</div><h2 id="layout">System-level design and individual optical units</h2></div>
+    <p class="design-intro">The design is presented from the complete instrument down to its two principal optical assemblies. The schematics communicate the optical arrangement, while the Fusion 360 models show the corresponding mechanical layout and component integration.</p>
+
+    <h3 class="design-subhead">Complete smFRET confocal microscope</h3>
+    <p>The overall 3D model brings together the Laser Coupling Unit, Confocal Scan Box, and microscope body to show how the major assemblies form the complete instrument.</p>
+    <div class="design-gallery">
+      <figure class="wide">
+        <a href="smFRET%20Confocal%20Microscope%20Set-up%20Schematic.tif" target="_blank" rel="noopener noreferrer">
+          <img src="smFRET%20Confocal%20Microscope%20Set-up%20Schematic.tif" alt="Overall Fusion 360 3D model of the smFRET confocal microscope, including the laser coupling unit, confocal scan box, and microscope body" loading="lazy">
+        </a>
+        <figcaption>Overall smFRET confocal microscope setup — Fusion 360 3D assembly showing the Laser Coupling Unit, Confocal Scan Box, and microscope body.</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="design-subhead">Laser Coupling Unit</h3>
+    <p>The Laser Coupling Unit combines the free-space excitation beams and couples them into a polarization-maintaining single-mode fiber for delivery to the confocal microscope.</p>
+    <div class="design-gallery">
+      <figure>
+        <a href="Laser%20Coupling%20Unit%20Schematic.jpg" target="_blank" rel="noopener noreferrer">
+          <img src="Laser%20Coupling%20Unit%20Schematic.jpg" alt="Optical schematic of the Laser Coupling Unit" loading="lazy">
+        </a>
+        <figcaption>Laser Coupling Unit — optical schematic.</figcaption>
+      </figure>
+      <figure>
+        <a href="Laser%20Coupling%20Unit.tif" target="_blank" rel="noopener noreferrer">
+          <img src="Laser%20Coupling%20Unit.tif" alt="Fusion 360 3D model of the Laser Coupling Unit" loading="lazy">
+        </a>
+        <figcaption>Laser Coupling Unit — Fusion 360 3D model.</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="design-subhead">Confocal Scan Box</h3>
+    <p>The Confocal Scan Box houses the excitation-beam steering and fluorescence collection/detection optics, including the confocal filtering and polarization- and wavelength-resolved detection paths described above.</p>
+    <div class="design-gallery">
+      <figure class="wide">
+        <a href="Confocal%20Box%20Schematic.jpg" target="_blank" rel="noopener noreferrer">
+          <img src="Confocal%20Box%20Schematic.jpg" alt="Optical schematic of the Confocal Scan Box" loading="lazy">
+        </a>
+        <figcaption>Confocal Scan Box — optical schematic.</figcaption>
+      </figure>
+      <figure>
+        <a href="Confocal%20Scan%20Box%20CAD_1.tif" target="_blank" rel="noopener noreferrer">
+          <img src="Confocal%20Scan%20Box%20CAD_1.tif" alt="First Fusion 360 3D view of the Confocal Scan Box" loading="lazy">
+        </a>
+        <figcaption>Confocal Scan Box — Fusion 360 3D view 1.</figcaption>
+      </figure>
+      <figure>
+        <a href="Confocal%20Scan%20Box%20CAD_2.tif" target="_blank" rel="noopener noreferrer">
+          <img src="Confocal%20Scan%20Box%20CAD_2.tif" alt="Second Fusion 360 3D view of the Confocal Scan Box" loading="lazy">
+        </a>
+        <figcaption>Confocal Scan Box — Fusion 360 3D view 2.</figcaption>
+      </figure>
+      <figure class="wide">
+        <a href="Confocal%20Scan%20Box%20CAD_3.tif" target="_blank" rel="noopener noreferrer">
+          <img src="Confocal%20Scan%20Box%20CAD_3.tif" alt="Third Fusion 360 3D view of the Confocal Scan Box" loading="lazy">
+        </a>
+        <figcaption>Confocal Scan Box — Fusion 360 3D view 3.</figcaption>
+      </figure>
+    </div>
   </section>
 
   <section aria-labelledby="integration">
