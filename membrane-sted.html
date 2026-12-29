@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="STED super-resolution microscopy of force-induced membrane nanotubes to measure biomembrane tension — an optical tweezers and micropipette aspiration platform developed by Debjit Roy, Ph.D.">
+  <meta name="theme-color" content="#101923">
+  <title>Measuring Membrane Tension with STED Microscopy | Debjit Roy, Ph.D.</title>
+  <style>
+    :root{--bg:#101923;--panel:#172431;--ink:#edf3f6;--muted:#a8b8c4;--line:#304352;--accent:#63d6c4;--accent2:#83aef5;--max:1000px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(16,25,35,.92);backdrop-filter:blur(14px);border-bottom:1px solid rgba(168,184,196,.15)}
+    nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:750;letter-spacing:.02em;color:var(--ink)}.brand span{color:var(--accent)}.navlinks{display:flex;gap:20px;flex-wrap:wrap;font-size:.9rem}.navlinks a{color:var(--muted)}
+    main{padding:64px 0 86px}.eyebrow,.kicker{color:var(--accent);font-size:.76rem;font-weight:750;letter-spacing:.16em;text-transform:uppercase}
+    h1{font-size:clamp(2.2rem,5vw,4rem);line-height:1.1;letter-spacing:-.045em;margin:12px 0 18px;max-width:900px}
+    .intro{font-size:1.12rem;color:var(--muted);max-width:880px;margin:0 0 30px}
+    section{margin-top:48px}.section-head{margin-bottom:18px}h2{font-size:clamp(1.55rem,3vw,2.1rem);line-height:1.2;letter-spacing:-.025em;margin:8px 0 12px}
+    h3{font-size:1.18rem;line-height:1.3;margin:28px 0 8px}p{color:var(--muted);margin:0 0 16px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:clamp(20px,3vw,30px)}
+    .specs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:20px}.spec{border:1px solid var(--line);border-radius:9px;padding:16px;background:rgba(255,255,255,.02)}.spec strong{display:block;font-size:1.08rem;color:var(--ink)}.spec span{font-size:.84rem;color:var(--muted)}
+    .gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:20px}.gallery figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px;min-width:0}.gallery img{display:block;width:100%;height:auto;max-height:680px;object-fit:contain;border-radius:7px;background:#0b1118}.gallery figcaption{font-size:.9rem;color:var(--muted);margin-top:11px}.gallery .wide{grid-column:1/-1}.gallery a{display:block}.gallery a:hover{opacity:.92}.subcopy{max-width:880px}
+    .note{border-left:3px solid var(--accent);padding:4px 0 4px 18px;margin-top:22px}.note p{margin:0}
+    .publication{font-size:.94rem}.back{display:inline-block;margin-top:38px;font-weight:650}footer{border-top:1px solid rgba(168,184,196,.13);padding:24px 0;color:var(--muted);font-size:.84rem}
+    @media(max-width:720px){nav{align-items:flex-start;padding:15px 0;flex-direction:column}.navlinks{gap:14px}main{padding:44px 0 64px}.specs{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery{grid-template-columns:1fr}.gallery .wide{grid-column:auto}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav aria-label="Main navigation">
+  <a class="brand" href="index.html">DEBJIT ROY<span>.</span></a>
+  <div class="navlinks"><a href="index.html#about">About</a><a href="index.html#projects">Projects</a><a href="index.html#experience">Experience</a><a href="resume.html">Resume</a><a href="index.html#contact">Contact</a></div>
+</nav></div></header>
+<main class="wrap">
+  <div class="eyebrow">Project 03 · Optical tweezers and super-resolution microscopy</div>
+  <h1>Measuring membrane tension with STED microscopy</h1>
+  <p class="intro">Membrane tension influences the shape and mechanics of plasma-membrane tubular protrusions, but measuring local membrane tension directly is challenging. In this project, I integrated optical tweezers with a commercial STED microscope and combined optical manipulation with micropipette aspiration of giant unilamellar vesicles (GUVs). By imaging force-induced membrane nanotubes with stimulated emission depletion (STED) microscopy, we directly measured their diameters and demonstrated a route to assessing membrane tension from super-resolution images.</p>
+
+  <section aria-labelledby="concept">
+    <div class="section-head"><div class="kicker">01 / Experimental idea</div><h2 id="concept">Use a force-induced nanotube as a nanoscale readout of membrane tension</h2></div>
+    <div class="panel">
+      <p>The experiment combined three complementary methods. First, a micropipette held and aspirated a GUV, setting its membrane tension through the applied aspiration pressure. Second, an optical trap was used to pull a narrow membrane nanotube from the vesicle. Third, confocal and STED fluorescence imaging were used to visualize the nanotube and measure its diameter.</p>
+      <p>For a given membrane tension, the membrane curvature-elasticity model predicts the equilibrium nanotube diameter when the membrane bending rigidity is known. We compared these model-derived diameters with direct measurements from STED images over a range of aspiration pressures. The measured and calculated diameters agreed very well, supporting the use of STED imaging of pulled nanotubes as a potential method for assessing local membrane tension.</p>
+      <div class="specs">
+        <div class="spec"><strong>GUVs</strong><span>Model membrane system</span></div>
+        <div class="spec"><strong>Micropipette</strong><span>Controlled membrane aspiration</span></div>
+        <div class="spec"><strong>1064 nm</strong><span>Optical trapping laser</span></div>
+        <div class="spec"><strong>3D STED</strong><span>Nanotube super-resolution imaging</span></div>
+      </div>
+    </div>
+    <div class="gallery">
+      <figure class="wide">
+        <a href="NL_Experimental%20schematic.png" target="_blank" rel="noopener noreferrer"><img src="NL_Experimental%20schematic.png" alt="Experimental concept showing GUV aspiration, optical pulling of a membrane nanotube, and confocal versus three-dimensional STED imaging and line scans" loading="lazy"></a>
+        <figcaption>Experimental concept and representative imaging. The schematic summarizes GUV aspiration and nanotube extraction, followed by confocal and 3D STED imaging. The line-scan illustrations compare the effective scanning volumes and the resulting profiles across a membrane nanotube; the STED measurement resolves the tube more sharply than confocal imaging.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section aria-labelledby="platform">
+    <div class="section-head"><div class="kicker">02 / Integrated experimental platform</div><h2 id="platform">Micropipette aspiration, optical trapping, and fluorescence imaging</h2></div>
+    <p class="subcopy">The experimental platform consisted of three coordinated subsystems: a micropipette and micromanipulator for holding and aspirating GUVs; an optical tweezers path for extracting membrane nanotubes; and confocal/STED scanning optics for fluorescence imaging. The optical tweezers was integrated into an Abberior STED imaging system built around an Olympus IX83 microscope.</p>
+    <div class="gallery">
+      <figure class="wide">
+        <a href="NL_Set-up%20Schematic.jpg" target="_blank" rel="noopener noreferrer"><img src="NL_Set-up%20Schematic.jpg" alt="Optical schematic of the integrated optical tweezers and STED microscope experimental setup" loading="lazy"></a>
+        <figcaption>Optical setup schematic showing the integrated trapping and STED imaging beam paths and the experimental arrangement.</figcaption>
+      </figure>
+      <figure class="wide">
+        <a href="NL_image%20of%20the%20set-up.jpg" target="_blank" rel="noopener noreferrer"><img src="NL_image%20of%20the%20set-up.jpg" alt="Photograph of the optical tweezers and STED microscope experimental setup" loading="lazy"></a>
+        <figcaption>Photograph of the experimental setup, showing the integrated microscope and optical-tweezers arrangement.</figcaption>
+      </figure>
+    </div>
+
+    <h3>Optical tweezers and calibration</h3>
+    <p>The trapping beam was an expanded and collimated TEM<sub>00</sub> continuous-wave 1064 nm Nd:YAG laser (YLR-10-LP, IPG Photonics). It was introduced through the rear port of the microscope and focused at the sample through a 60× water-immersion objective (UPLSAPO60, NA 1.2, Olympus), which was also used for fluorescence imaging. Typical trapping power was approximately 100 mW at the sample.</p>
+    <p>Trap stiffness was quantified using the viscous-drag method and measured to be 74 ± 2 pN/µm. Bright-field images were acquired with a monochrome CCD camera (JENOPTIK ProgRes M) positioned at the microscope back port. A micropipette was brought into the sample chamber using a three-dimensional micromanipulator (Narishige) mounted on the microscope to hold and aspirate the GUVs.</p>
+
+    <h3>Confocal and 3D STED imaging</h3>
+    <p>For fluorescence imaging, a pulsed 640 nm laser provided excitation and a pulsed 775 nm laser provided stimulated-emission depletion. A spatial light modulator in the STED beam path enabled three-dimensional STED imaging. The measured imaging resolution was below 40 nm in the lateral direction and approximately 120 nm in the axial direction.</p>
+    <div class="gallery">
+      <figure class="wide">
+        <a href="NL_Beam%20profile%20of%20Excitation%20and%20STED%20beams.jpg" target="_blank" rel="noopener noreferrer"><img src="NL_Beam%20profile%20of%20Excitation%20and%20STED%20beams.jpg" alt="Measured beam profiles of the 640 nanometer excitation and 775 nanometer STED beams" loading="lazy"></a>
+        <figcaption>Beam profiles of the excitation and STED beams used for fluorescence imaging and depletion.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section aria-labelledby="results">
+    <div class="section-head"><div class="kicker">03 / Measurement and validation</div><h2 id="results">Direct STED measurements agree with the membrane-elasticity model</h2></div>
+    <p class="subcopy">Membrane nanotube diameters were measured from STED images at different aspiration pressures. These experimental diameters were compared with values calculated from the applied membrane tension using the membrane curvature-elasticity model and independently measured bending rigidity. The close agreement between the two provides the central validation of the approach.</p>
+    <div class="gallery">
+      <figure class="wide">
+        <a href="NL_Data.png" target="_blank" rel="noopener noreferrer"><img src="NL_Data.png" alt="Comparison of membrane nanotube diameters measured by STED microscopy and calculated using the membrane curvature-elasticity model" loading="lazy"></a>
+        <figcaption>Comparison of nanotube diameters measured directly by STED microscopy with diameters predicted by the membrane curvature-elasticity model using independently measured bending rigidity.</figcaption>
+      </figure>
+    </div>
+    <div class="panel" style="margin-top:22px">
+      <p>The agreement between the STED measurements and the elastic-model predictions demonstrates that the nanotube diameter can serve as a quantitative reporter of membrane tension. This work established a super-resolution imaging approach with the potential to measure local tension in cell membranes, using force-induced membrane nanotubes as the physical readout.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="publication">
+    <div class="section-head"><div class="kicker">04 / Publication</div><h2 id="publication">Peer-reviewed research</h2></div>
+    <div class="panel publication">
+      <p><strong>Debjit Roy, Jan Steinkühler, Ziliang Zhao, Reinhard Lipowsky, and Rumiana Dimova.</strong> “Mechanical Tension of Biomembranes Can Be Measured by Super Resolution (STED) Microscopy of Force-Induced Nanotubes.” <em>Nano Letters</em> 20(5), 3185–3191 (2020).</p>
+      <p><a href="https://doi.org/10.1021/acs.nanolett.9b05232" target="_blank" rel="noopener noreferrer">https://doi.org/10.1021/acs.nanolett.9b05232 ↗</a></p>
+    </div>
+  </section>
+
+  <a class="back" href="index.html#projects">← Back to selected technical projects</a>
+</main>
+<footer><div class="wrap">© 2026 Debjit Roy, Ph.D. · Optical Engineering · Microscopy</div></footer>
+</body>
+</html>
